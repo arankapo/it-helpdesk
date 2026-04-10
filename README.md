@@ -2,7 +2,7 @@
 
 Aplikasi manajemen tiket IT Support berbasis web untuk membantu tim IT dalam mengelola dan melacak keluhan pengguna secara efisien.
 
-**Live Demo**: [https://it-helpdesk-rian.vercel.app](https://it-helpdesk-rian.vercel.app)
+**Live Demo**: [https://it-helpdesk-rian.vercel.app](https://it-helpdesk-two.vercel.app/)
 
 ![Dashboard Preview](./preview.png)
 
